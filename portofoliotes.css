@@ -1,0 +1,223 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffe6e6;
+  color: #222;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgb(247, 170, 229);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  color: #ff4d6d;
+  font-weight: 600;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.navbar ul li a:hover {
+  color: #ff4d6d;
+}
+
+/* Home Section - dibuat full layar */
+.home {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  min-height: 100vh; /* penuh satu layar */
+  padding: 0 40px;
+  flex-wrap: wrap;
+  text-align: left;
+}
+
+.home .intro {
+  max-width: 500px;
+}
+
+.home h3 {
+  color: #444;
+  font-size: 20px;
+}
+
+.home h1 {
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.home h1 span {
+  color: #f298a8;
+}
+
+.home p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.home .social-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.home .social-icons img {
+  width: 40px;
+  transition: transform 0.3s;
+}
+
+.home .social-icons img:hover {
+  transform: scale(1.2);
+}
+
+.home-img img {
+  width: 300px;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* About Section */
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 100px 40px;
+  flex-wrap: wrap;
+  background: #ff78cb;
+  min-height: 100vh; /* penuh juga */
+}
+
+.about-img img {
+  width: 300px;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+/* Services Section */
+.services {
+  text-align: center;
+  padding: 100px 20px;
+  background: #e499b2;
+  min-height: 100vh;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.services p {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+}
+
+.service-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.service-item {
+  background: #d4ff00;
+  padding: 15px 25px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.service-item:hover {
+  background: #c3e000;
+}
+
+/* Projects Section */
+.projects {
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 100vh;
+}
+
+.project-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: rgb(249, 247, 247);
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 15px 15px 0 0;
+}
+
+.project-card h3 {
+  color: #eba2af;
+}
+
+.project-card p {
+  padding: 0 15px 20px 15px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #fcb9c6;
+  color: rgb(220, 99, 99);
+  font-weight: 500;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .home-img img {
+    width: 200px;
+  }
+
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+}
